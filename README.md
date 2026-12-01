@@ -1,9 +1,9 @@
-# DOME: A Configurable Dataverse MCP Server
+# DOME: A Configurable Dataverse Repository MCP Server
 
 ![DOME logo](./dome_logo.png)
 
-DOME (Dataverse OpenAPI MCP Engine) is a configurable MCP engine that turns a Dataverse OpenAPI document into MCP tools,
-making selected parts of the Dataverse API available to AI agents, agent harnesses, and other
+DOME ([Dataverse](https://dataverse.org/) OpenAPI MCP Engine) is a configurable MCP server 
+that turns a Dataverse OpenAPI document into MCP tools,  making selected parts of the Dataverse API available to AI agents, agent harnesses, and other
 MCP clients.
 
 The Dataverse OpenAPI specification defines more than 500 endpoints, but many are administrative or
